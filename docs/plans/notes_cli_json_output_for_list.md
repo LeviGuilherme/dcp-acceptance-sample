@@ -4,10 +4,10 @@ project: notes-cli
 title: JSON output for list
 kind: feature
 version: v0.2.0
-status: active
+status: completed
 author: null
 created_at: '2026-12-15T14:17:49'
-updated_at: '2026-12-15T14:18:00'
+updated_at: '2026-12-15T14:18:11'
 session_id: null
 tags: []
 supersedes: null
@@ -17,9 +17,13 @@ backlog_items:
 - FEAT-001
 milestones:
 - name: JSON output with tests
-  done: false
+  done: true
+  done_at: '2026-12-15'
+  by: null
 - name: README
-  done: false
+  done: true
+  done_at: '2026-12-15'
+  by: null
 status_log:
 - at: '2026-12-15T14:17:49'
   by: null
@@ -29,6 +33,16 @@ status_log:
   by: null
   status: active
   note: Plan updated
+- at: '2026-12-15T14:18:11'
+  by: null
+  note: Milestone 'JSON output with tests' completed
+- at: '2026-12-15T14:18:11'
+  by: null
+  note: Milestone 'README' completed
+- at: '2026-12-15T14:18:11'
+  by: null
+  status: completed
+  note: All milestones completed
 ---
 
 ---

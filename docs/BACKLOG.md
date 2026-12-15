@@ -8,14 +8,6 @@ Each item: `### <ID>: <title>` with the fields `Severity` (bugs: critical, high,
 
 ## Features
 
-### FEAT-001: JSON output for list
-- **Priority**: medium
-- **Epic**: EPIC-001
-- **Status**: planned
-- **Found**: 2026-12-15
-- **Plan**: notes_cli_json_output_for_list
-- **Description**: A --json flag on the list command prints the notes as a JSON array
-
 ## Improvements
 
 ## Adjustments
@@ -29,3 +21,12 @@ Each item: `### <ID>: <title>` with the fields `Severity` (bugs: critical, high,
 - **Description**: Core note taking
 
 ## Closed
+
+### FEAT-001: JSON output for list
+- **Priority**: medium
+- **Epic**: EPIC-001
+- **Status**: done
+- **Found**: 2026-12-15
+- **Plan**: notes_cli_json_output_for_list
+- **Closed**: 2026-12-15, plan notes_cli_json_output_for_list
+- **Description**: A --json flag on the list command prints the notes as a JSON array
