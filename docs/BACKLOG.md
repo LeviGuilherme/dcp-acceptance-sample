@@ -8,6 +8,14 @@ Each item: `### <ID>: <title>` with the fields `Severity` (bugs: critical, high,
 
 ## Features
 
+### FEAT-002: Global --json flag
+- **Priority**: low
+- **Epic**: EPIC-001
+- **Status**: open
+- **Found**: 2026-12-15
+- **Plan**: -
+- **Description**: Every command accepts --json; add prints the created note as JSON
+
 ## Improvements
 
 ## Adjustments
