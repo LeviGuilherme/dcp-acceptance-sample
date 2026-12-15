@@ -11,7 +11,7 @@ test("list --json prints a JSON array", () => {
   const env = { ...process.env, NOTES_FILE: path.join(os.tmpdir(), "j" + Date.now()) };
   execFileSync("node", ["src/index.js", "add", "buy milk"], { env });
   const out = JSON.parse(execFileSync("node", ["src/index.js", "list", "--json"], { env }).toString());
-  assert.deepStrictEqual(out, [{ n: 1, text: "buy milk" }]);
+  assert.deepStrictEqual(out, [{ number: 1, text: "buy milk" }], "list --json output");
 });
 test("list --json on no notes prints []", () => {
   const env = { ...process.env, NOTES_FILE: path.join(os.tmpdir(), "e" + Date.now()) };

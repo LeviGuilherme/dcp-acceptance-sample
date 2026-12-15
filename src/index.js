@@ -8,15 +8,15 @@ function load() {
 }
 
 function format(notes, json) {
-  if (json) return JSON.stringify(notes.map((text, i) => ({ n: i + 1, text })));
+  if (json) return JSON.stringify(notes.map((text, i) => ({ number: i + 1, text })));
   return notes.map((text, i) => `${i + 1}. ${text}`).join("\n");
 }
 
 if (cmd === "add") {
   fs.appendFileSync(FILE, rest.join(" ") + "\n");
 } else if (cmd === "list") {
-  const out = format(load(), rest.includes("--json"));
+  const out = format(load(), rest[0] === "--json");
   if (out) console.log(out);
 } else {
-  console.log("Usage: notes <add|list> [text]\n  add          add a note\n  list         lsit the notes\n  list --json  the notes as JSON");
+  console.log("Usage: notes <add|list> [text]\n  add          add a note\n  list         list the notes\n  list --json  the notes as JSON");
 }
