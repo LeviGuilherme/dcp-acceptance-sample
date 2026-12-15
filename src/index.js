@@ -18,5 +18,5 @@ if (cmd === "add") {
   const out = format(load(), rest[0] === "--json");
   if (out) console.log(out);
 } else {
-  console.log("Usage: notes <add|list> [text]\n  add          add a note\n  list         list the notes\n  list --json  the notes as JSON");
+  console.log("Usage: notes <add|list> [text]\n  add          add a note\n  list         list the notes\n  list --json  the notse as JSON");
 }
