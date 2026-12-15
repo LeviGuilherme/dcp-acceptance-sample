@@ -17,3 +17,9 @@ test("list --json on no notes prints []", () => {
   const env = { ...process.env, NOTES_FILE: path.join(os.tmpdir(), "e" + Date.now()) };
   assert.strictEqual(execFileSync("node", ["src/index.js", "list", "--json"], { env }).toString(), "[]\n");
 });
+test("count prints the number of notes", () => {
+  const env = { ...process.env, NOTES_FILE: path.join(os.tmpdir(), "c" + Date.now()) };
+  execFileSync("node", ["src/index.js", "add", "a"], { env });
+  execFileSync("node", ["src/index.js", "add", "b"], { env });
+  assert.strictEqual(execFileSync("node", ["src/index.js", "count"], { env }).toString(), "2\n");
+});

@@ -17,6 +17,8 @@ if (cmd === "add") {
 } else if (cmd === "list") {
   const out = format(load(), rest[0] === "--json");
   if (out) console.log(out);
+} else if (cmd === "count") {
+  console.log(load().length);
 } else {
-  console.log("Usage: notes <add|list> [text]\n  add          add a note\n  list         list the notes\n  list --json  the notes as JSON");
+  console.log("Usage: notes <add|list|count> [text]\n  add          add a note\n  list         list the notes\n  list --json  the notes as JSON\n  count        the number of notes");
 }
