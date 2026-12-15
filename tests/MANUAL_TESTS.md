@@ -14,5 +14,5 @@ How to record a run: in each test of the current run, mark exactly one box of th
   1. Run `notes add buy milk`, then `notes list`.
 - **Expected**:
   - The list prints `1. buy milk`.
-- **Result**: [ ] Pass [ ] Fail [ ] Blocked
+- **Result** (v0.2.0-rc.1): [ ] Pass [ ] Fail [ ] Blocked
 - **Notes**:
