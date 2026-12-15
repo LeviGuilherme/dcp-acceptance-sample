@@ -1,0 +1,7 @@
+{
+  "name": "notes-cli",
+  "version": "0.1.0",
+  "description": "Keep short notes from the terminal",
+  "bin": {"notes": "src/index.js"},
+  "scripts": {"test": "node --test"}
+}
