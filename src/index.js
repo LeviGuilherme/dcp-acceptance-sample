@@ -2,7 +2,21 @@
 const fs = require("fs");
 const FILE = process.env.NOTES_FILE || "notes.txt";
 const [cmd, ...rest] = process.argv.slice(2);
-function load() { return fs.existsSync(FILE) ? fs.readFileSync(FILE, "utf8").split("\n").filter(Boolean) : []; }
-if (cmd === "add") { fs.appendFileSync(FILE, rest.join(" ") + "\n"); }
-else if (cmd === "list") { load().forEach((n, i) => console.log(`${i + 1}. ${n}`)); }
-else { console.log("Usage: notes <add|list> [text]\n  add   add a note\n  list  lsit the notes"); }
+
+function load() {
+  return fs.existsSync(FILE) ? fs.readFileSync(FILE, "utf8").split("\n").filter(Boolean) : [];
+}
+
+function format(notes, json) {
+  if (json) return JSON.stringify(notes.map((text, i) => ({ number: i + 1, text })));
+  return notes.map((text, i) => `${i + 1}. ${text}`).join("\n");
+}
+
+if (cmd === "add") {
+  fs.appendFileSync(FILE, rest.join(" ") + "\n");
+} else if (cmd === "list") {
+  const out = format(load(), rest[0] === "--json");
+  if (out) console.log(out);
+} else {
+  console.log("Usage: notes <add|list> [text]\n  add          add a note\n  list         list the notes\n  list --json  the notes as JSON");
+}

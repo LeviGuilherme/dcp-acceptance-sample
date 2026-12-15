@@ -13,6 +13,7 @@ npm install -g .
 ```
 notes add buy milk
 notes list
+notes list --json   # the notes as a JSON array, for scripts
 ```
 
 ## License

@@ -7,4 +7,4 @@ Each release: `## vX.Y.Z: <name>` with the fields `Status` (planned, in_progress
 ## v0.2.0: Scripting
 - **Status**: planned
 - **Goal**: Scripts can read the notes
-- **Items**: -
+- **Items**: FEAT-001
