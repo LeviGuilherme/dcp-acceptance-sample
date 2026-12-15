@@ -1,7 +1,19 @@
 {
   "project_name": "notes-cli",
-  "test_commands": ["npm test"],
-  "docs": {"user_doc": "README.md"},
-  "devops": {"branching": "integration", "integration_branch": "dev", "production_branch": "main", "version_files": ["package.json"]},
-  "speckit": {"enabled": false}
+  "test_commands": [
+    "npm test"
+  ],
+  "docs": {
+    "user_doc": "README.md"
+  },
+  "devops": {
+    "branching": "trunk",
+    "production_branch": "main",
+    "version_files": [
+      "package.json"
+    ]
+  },
+  "speckit": {
+    "enabled": false
+  }
 }
